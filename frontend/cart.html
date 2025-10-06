@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cart - Mini E-Commerce</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="js/cart.js" defer></script>
+</head>
+<body onload="displayCart()">
+  <header>
+    <h1>Your Cart</h1>
+    <nav>
+      <a href="shop.html">Shop</a>
+      <a href="index.html">Logout</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="cart-items" class="cart-container"></section>
+    <h3 id="total">Total: Ksh 0</h3>
+    <button class="btn" onclick="alert('Checkout Complete! Thank you for your purchase!')">Checkout</button>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Mini E-Commerce</p>
+  </footer>
+</body>
+</html>
